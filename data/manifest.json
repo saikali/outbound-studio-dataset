@@ -1,0 +1,10 @@
+{
+  "seed": 20261213,
+  "counts": {
+    "accounts": 90,
+    "support_tickets": 187,
+    "sales_calls": 30,
+    "internal_discussions": 39,
+    "ground_truth_conversations": 25
+  }
+}
